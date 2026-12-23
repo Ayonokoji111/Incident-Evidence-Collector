@@ -1,0 +1,66 @@
+====================================
+      SYSTEM INFORMATION REPORT
+====================================
+
+SYSTEM DETAILS
+
+------------------------------------
+Execution Time: Wed Dec 23 17:58:53 IST 2026
+Command: date 
+Command Output:
+Wed Dec 23 17:58:53 IST 2026
+Exit Status: 0
+------------------------------------
+
+------------------------------------
+Execution Time: Wed Dec 23 17:58:53 IST 2026
+Command: hostname 
+Command Output:
+Shashanks-MacBook-Air
+Exit Status: 0
+------------------------------------
+
+------------------------------------
+Execution Time: Wed Dec 23 17:58:53 IST 2026
+Command: whoami 
+Command Output:
+shashank
+Exit Status: 0
+------------------------------------
+
+------------------------------------
+Execution Time: Wed Dec 23 17:58:53 IST 2026
+Command: uptime 
+Command Output:
+17:58  up  8:22, 2 users, load averages: 1.72 1.69 1.71
+Exit Status: 0
+------------------------------------
+
+------------------------------------
+Execution Time: Wed Dec 23 17:58:53 IST 2026
+Command: who 
+Command Output:
+shashank         console      23 Dec 09:36 
+shashank         ttys000      23 Dec 10:01 
+Exit Status: 0
+------------------------------------
+
+------------------------------------
+Execution Time: Wed Dec 23 17:58:53 IST 2026
+Command: sw_vers 
+Command Output:
+ProductName:		macOS
+ProductVersion:		26.5.2
+BuildVersion:		25F84
+Exit Status: 0
+------------------------------------
+
+------------------------------------
+Execution Time: Wed Dec 23 17:58:54 IST 2026
+Command: uname -a 
+Command Output:
+Darwin Shashanks-MacBook-Air 25.5.0 Darwin Kernel Version 25.5.0: Tue Jun  9 22:26:46 PDT 2026; root:xnu-12377.121.10~1/RELEASE_ARM64_T8103 arm64
+Exit Status: 0
+------------------------------------
+
+System Information Collection Completed.

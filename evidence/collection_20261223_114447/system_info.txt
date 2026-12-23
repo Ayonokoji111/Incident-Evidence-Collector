@@ -1,0 +1,29 @@
+====================================
+      SYSTEM INFORMATION REPORT
+====================================
+
+Collection Time:
+Wed Dec 23 11:44:47 IST 2026
+
+Hostname:
+Shashanks-MacBook-Air
+
+Current User:
+shashank
+
+System Uptime:
+11:44  up  2:08, 2 users, load averages: 1.68 2.11 2.83
+
+Logged-in Users:
+shashank         console      23 Dec 09:36 
+shashank         ttys000      23 Dec 10:01 
+
+Operating System:
+ProductName:		macOS
+ProductVersion:		26.5.2
+BuildVersion:		25F84
+
+Kernel Information:
+Darwin Shashanks-MacBook-Air 25.5.0 Darwin Kernel Version 25.5.0: Tue Jun  9 22:26:46 PDT 2026; root:xnu-12377.121.10~1/RELEASE_ARM64_T8103 arm64
+
+Collection Completed.

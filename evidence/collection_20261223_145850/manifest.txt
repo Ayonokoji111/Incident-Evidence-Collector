@@ -1,0 +1,13 @@
+====================================
+       EVIDENCE MANIFEST
+====================================
+
+Manifest Creation Time: Wed Dec 23 14:58:51 IST 2026
+
+SHA-256 File Hashes:
+8f166271a67001ad27e592d3f7615f409f137014e12ab110c1a3e1e75ee53167  /Users/shashank/Desktop/Incident-Evidence-Collector/evidence/collection_20261223_145850/filesystem_info.txt
+6d2161b1311caf0fffd2f31172ece01b43f0cc62640538ffa5795d80d2d5ab94  /Users/shashank/Desktop/Incident-Evidence-Collector/evidence/collection_20261223_145850/network_info.txt
+be56dd53281c3764d622fe7d50e27ec6588fbb30d526e860557f59a6cc1ab7a0  /Users/shashank/Desktop/Incident-Evidence-Collector/evidence/collection_20261223_145850/process_info.txt
+7d2bce8a6a702fedb85f8909f36d1aba4177a6047db264a6eee6ad3849680ad1  /Users/shashank/Desktop/Incident-Evidence-Collector/evidence/collection_20261223_145850/system_info.txt
+
+Manifest Creation Completed.

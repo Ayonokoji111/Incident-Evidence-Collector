@@ -1,0 +1,504 @@
+====================================
+       PROCESS INFORMATION
+====================================
+
+PROCESS DETAILS
+
+------------------------------------
+Execution Time: Wed Dec 23 17:58:54 IST 2026
+Command: ps -A -o pid,ppid,user,%cpu,%mem,etime,comm 
+Command Output:
+  PID  PPID USER              %CPU %MEM  ELAPSED COMM
+    1     0 root               0.2  0.1 08:22:22 /sbin/launchd
+   95     1 root               0.1  0.2 08:22:17 /usr/libexec/logd
+   97     1 root               0.0  0.1 08:22:17 /usr/libexec/UserEventAgent
+   99     1 root               0.2  0.1 08:22:17 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  100     1 root               0.0  0.1 08:22:17 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+  103     1 root               0.0  0.1 08:22:17 /usr/sbin/systemstats
+  107     1 root               0.0  0.1 08:22:17 /usr/libexec/configd
+  109     1 root               0.0  0.1 08:22:17 /System/Library/CoreServices/powerd.bundle/powerd
+  110     1 root               0.0  0.0 08:22:17 /usr/libexec/IOMFB_bics_daemon
+  114     1 root               0.0  0.0 08:22:17 /usr/libexec/remoted
+  118     1 _corespeechd       0.0  0.0 08:22:17 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd_system
+  120     1 root               0.0  0.0 08:22:17 /usr/libexec/watchdogd
+  124     1 root               0.0  0.2 08:22:17 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+  126     1 root               0.0  0.0 08:22:17 /usr/libexec/kernelmanagerd
+  127     1 root               0.0  0.0 08:22:17 /usr/libexec/diskarbitrationd
+  131     1 root               0.0  0.0 08:22:17 /usr/sbin/syslogd
+  133     1 root               0.0  0.0 08:22:17 /usr/libexec/thermalmonitord
+  134     1 root               0.0  0.1 08:22:17 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+  135     1 root               1.5  0.2 08:22:17 /usr/libexec/xprotectd
+  136     1 root               0.4  0.1 08:22:17 /usr/libexec/opendirectoryd
+  137     1 root               0.0  0.1 08:22:17 /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  138     1 root               0.2  0.1 08:22:17 /System/Library/CoreServices/launchservicesd
+  139     1 _timed             0.0  0.0 08:22:17 /usr/libexec/timed
+  140     1 _usbmuxd           0.0  0.0 08:22:17 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd
+  141     1 root               0.0  0.0 08:22:17 /usr/sbin/securityd
+  143     1 _locationd         1.6  0.2 08:22:17 /usr/libexec/locationd
+  146     1 root               0.0  0.0 08:22:17 autofsd
+  147     1 root               0.0  0.2 08:22:17 /usr/libexec/dasd
+  148     1 root               0.0  0.0 08:22:17 /usr/libexec/corerepaird
+  150     1 _distnote          0.0  0.0 08:22:17 /usr/sbin/distnoted
+  152     1 root               0.0  0.2 08:22:17 /usr/libexec/PerfPowerServices
+  154     1 root               0.0  0.0 08:22:17 /System/Library/CoreServices/logind
+  155     1 root               0.0  0.0 08:22:17 /System/Library/PrivateFrameworks/GenerationalStorage.framework/Versions/A/Support/revisiond
+  156     1 root               0.0  0.0 08:22:17 /usr/sbin/KernelEventAgent
+  160     1 root               0.0  0.1 08:22:17 /usr/sbin/bluetoothd
+  161     1 root               0.3  0.0 08:22:17 /usr/sbin/notifyd
+  163     1 root               0.1  0.1 08:22:17 /usr/libexec/corebrightnessd
+  164     1 root               0.0  0.0 08:22:17 /usr/libexec/AirPlayXPCHelper
+  165     1 root               0.0  0.1 08:22:17 /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/com.apple.cmio.registerassistantservice
+  167     1 _windowserver      4.3  0.8 08:22:17 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  168     1 root               0.0  0.1 08:22:17 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  169     1 root               0.0  0.1 08:22:17 /usr/sbin/cfprefsd
+  170     1 shashank           0.0  0.5 08:22:17 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow
+  173     1 root               0.0  0.1 08:22:17 /usr/libexec/runningboardd
+  174     1 root               0.0  0.0 08:22:17 /System/Library/CoreServices/coreservicesd
+  176     1 _coreaudiod        9.4  0.3 08:22:16 /usr/sbin/coreaudiod
+  179     1 root               0.0  0.1 08:22:16 /usr/libexec/lsd
+  184     1 root               0.0  0.0 08:22:16 /usr/libexec/apfsd
+  185     1 _nsurlsessiond     0.0  0.1 08:22:16 /usr/libexec/nsurlsessiond
+  188     1 _analyticsd        0.0  0.1 08:22:16 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd
+  189     1 root               0.0  0.1 08:22:16 /usr/libexec/biometrickitd
+  195     1 root               0.0  0.1 08:22:16 /usr/libexec/eligibilityd
+  202     1 _windowserver      0.0  0.0 08:22:16 /usr/sbin/distnoted
+  205     1 _coreaudiod        0.0  0.0 08:22:16 /usr/sbin/distnoted
+  232     1 _coreaudiod        0.0  0.0 08:22:16 Core Audio Driver (ParrotAudioPlugin.driver)
+  233     1 root               0.0  0.1 08:22:16 /usr/libexec/syspolicyd
+  236     1 root               0.0  0.2 08:22:16 /usr/libexec/airportd
+  243     1 _audiomxd          0.0  0.1 08:22:16 /usr/libexec/audiomxd
+  255     1 _mdnsresponder     0.0  0.1 08:22:16 /usr/sbin/mDNSResponder
+  256     1 root               0.0  0.1 08:22:16 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+  258     1 root               0.0  0.0 08:22:16 /usr/sbin/distnoted
+  269     1 _networkd          0.0  0.1 08:22:15 /usr/libexec/symptomsd
+  270     1 _appleevents       0.0  0.0 08:22:15 /System/Library/CoreServices/appleeventsd
+  272     1 _modelmanagerd     0.0  0.0 08:22:15 /usr/libexec/modelmanagerd
+  276     1 root               0.1  0.0 08:22:15 /usr/libexec/audioclocksyncd
+  278     1 _cmiodalassistants   0.0  0.0 08:22:16 /usr/sbin/distnoted
+  282     1 root               0.0  0.0 08:22:16 /System/Library/CoreServices/Software Update.app/Contents/Resources/suhelperd
+  284     1 _driverkit         0.0  0.0 08:22:15 /System/Library/DriverExtensions/com.apple.DriverKit-IOUserDockChannelSerial.dext/com.apple.DriverKit-IOUserDockChannelSerial
+  287     1 _driverkit         0.0  0.4 08:22:15 /System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN
+  288     1 _driverkit         0.0  0.0 08:22:15 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  300     1 root               0.0  0.0 08:22:15 /usr/sbin/mDNSResponderHelper
+  301     1 root               0.0  0.1 08:22:15 /usr/sbin/WirelessRadioManagerd
+  302     1 _audiomxd          0.0  0.0 08:22:15 /usr/sbin/distnoted
+  303     1 root               0.0  0.0 08:22:15 /usr/libexec/ApplicationFirewall/socketfilterfw
+  308     1 _cmiodalassistants   0.0  0.0 08:22:15 /usr/libexec/com.apple.cmio.videodriverkithostextension.systemextension/Contents/MacOS/com.apple.cmio.videodriverkithostextension
+  310     1 _cmiodalassistants   0.0  0.0 08:22:15 /usr/sbin/appleh13camerad
+  314     1 postgres           0.0  0.0 08:22:15 /Library/PostgreSQL/18/bin/postgres
+  316     1 _cmiodalassistants   0.0  0.0 08:22:15 /usr/libexec/cameracaptured
+  318     1 _cmiodalassistants   0.0  0.1 08:22:15 /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/UVCAssistant.systemextension/Contents/MacOS/UVCAssistant
+  319     1 _locationd         0.0  0.0 08:22:15 /usr/sbin/distnoted
+  323     1 _softwareupdate    0.0  0.0 08:22:15 /usr/sbin/distnoted
+  326     1 root               0.0  0.1 08:22:14 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  327     1 root               0.0  0.1 08:22:14 /usr/sbin/filecoordinationd
+  331     1 _mds_stores        0.0  0.4 08:22:14 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  332     1 root               0.0  0.0 08:22:14 /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+  335     1 root               0.0  0.1 08:22:14 /usr/libexec/searchpartyd
+  338     1 _ctkd              0.0  0.0 08:22:14 /System/Library/Frameworks/CryptoTokenKit.framework/ctkd
+  342     1 _nsurlsessiond     0.0  0.0 08:22:14 /usr/sbin/distnoted
+  347     1 _securityagent     0.0  0.0 08:22:14 /usr/sbin/distnoted
+  357     1 _spotlight         0.0  0.0 08:22:14 /usr/sbin/distnoted
+  359   314 postgres           0.0  0.0 08:22:13 postgres: logger 
+  360   314 postgres           0.0  0.0 08:22:13 postgres: io worker 1
+  361   314 postgres           0.0  0.0 08:22:13 postgres: io worker 2
+  362   314 postgres           0.0  0.0 08:22:13 postgres: io worker 0
+  363   314 postgres           0.0  0.0 08:22:13 postgres: checkpointer 
+  364   314 postgres           0.0  0.0 08:22:13 postgres: background writer 
+  367   314 postgres           0.0  0.0 08:22:13 postgres: walwriter 
+  368   314 postgres           0.0  0.0 08:22:13 postgres: autovacuum launcher 
+  369   314 postgres           0.0  0.0 08:22:13 postgres: logical replication launcher 
+  387     1 _accessoryupdater   0.0  0.0 08:22:12 /usr/sbin/distnoted
+  388   103 root               0.0  0.0 08:22:12 /usr/sbin/systemstats
+  394     1 root               0.0  0.1 08:22:11 /usr/libexec/gamepolicyd
+  400     1 _driverkit         0.0  0.0 08:22:04 /System/Library/DriverExtensions/IOUserBluetoothSerialDriver.dext/IOUserBluetoothSerialDriver
+  401     1 _driverkit         0.0  0.0 08:22:04 /System/Library/DriverExtensions/IOUserBluetoothSerialDriver.dext/IOUserBluetoothSerialDriver
+  405     1 shashank           0.0  0.0 08:22:03 /usr/sbin/distnoted
+  406     1 shashank           0.0  0.1 08:22:03 /usr/sbin/cfprefsd
+  407     1 shashank           0.0  0.1 08:22:03 /usr/libexec/secd
+  410     1 shashank           0.0  0.1 08:22:03 /usr/libexec/UserEventAgent
+  417     1 shashank           0.0  0.1 08:22:03 /usr/sbin/universalaccessd
+  419     1 shashank           0.0  0.0 08:22:03 /usr/libexec/containermanagerd
+  420     1 shashank           0.0  0.1 08:22:03 /usr/libexec/ContinuityCaptureAgent
+  421     1 shashank           0.0  0.1 08:22:03 /usr/libexec/pboard
+  422     1 shashank           0.0  0.2 08:22:03 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+  423     1 shashank           0.0  0.1 08:22:03 /usr/libexec/lsd
+  424     1 shashank           0.0  0.2 08:22:03 /usr/libexec/linkd
+  425     1 shashank           2.4  0.4 08:22:03 /System/Library/PrivateFrameworks/UniversalAccess.framework/Versions/A/Resources/AXVisualSupportAgent.app/Contents/MacOS/AXVisualSupportAgent
+  429     1 shashank           0.0  0.2 08:22:02 /usr/libexec/nsurlsessiond
+  430     1 shashank           0.0  0.1 08:22:02 /usr/libexec/rapportd
+  431     1 shashank           0.0  0.1 08:22:02 /usr/sbin/usernoted
+  432     1 shashank           0.0  0.2 08:22:02 /usr/libexec/routined
+  433     1 shashank           0.0  0.0 08:22:02 /System/Library/CoreServices/lockoutagent
+  434     1 shashank           0.0  0.2 08:22:02 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/ContextStoreAgent
+  435     1 shashank           0.0  0.1 08:22:02 /System/Library/PrivateFrameworks/UserNotificationsCore.framework/Support/usernotificationsd
+  440     1 shashank           0.0  0.2 08:22:02 /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd
+  441     1 shashank           0.0  0.2 08:22:02 /System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd
+  442     1 shashank           0.8  1.5 08:22:02 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+  443     1 _trustd            0.0  0.1 08:22:02 /usr/libexec/trustd
+  444     1 shashank           0.0  0.1 08:22:02 /System/Library/CoreServices/sharedfilelistd
+  446     1 shashank           0.0  0.2 08:22:02 /System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager
+  447     1 shashank           0.0  0.1 08:22:02 /System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Support/fontd
+  448     1 shashank           0.0  0.1 08:22:02 /usr/libexec/trustd
+  450     1 _appleevents       0.0  0.0 08:22:02 /usr/sbin/distnoted
+  451     1 shashank           0.0  0.1 08:22:02 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Support/fontworker
+  452     1 shashank           0.3  0.0 08:22:02 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+  455     1 shashank           0.0  0.4 08:22:02 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+  461     1 shashank           0.0  0.1 08:22:02 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  464     1 shashank           0.0  0.3 08:22:02 /usr/libexec/sharingd
+  466     1 shashank           0.0  0.1 08:22:02 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+  468     1 shashank           0.0  1.4 08:22:01 /Applications/Visual Studio Code.app/Contents/MacOS/Code
+  469     1 shashank           0.0  0.7 08:22:01 /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+  471     1 shashank           0.0  0.2 08:22:01 /System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd
+  472     1 shashank           0.0  0.8 08:22:01 /Applications/Spotify (old).app/Contents/MacOS/Spotify
+  473     1 shashank           0.0  0.3 08:22:01 /System/Applications/TextEdit.app/Contents/MacOS/TextEdit
+  474     1 shashank           0.0  0.1 08:22:01 /usr/libexec/spotlightknowledged.updater
+  475     1 shashank           0.0  0.2 08:22:01 /System/Applications/Preview.app/Contents/MacOS/Preview
+  476     1 shashank           0.0  0.2 08:22:01 /System/Applications/Notes.app/Contents/MacOS/Notes
+  477     1 shashank           0.0  0.2 08:22:01 /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+  478     1 shashank           0.0  0.5 08:22:01 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+  479     1 shashank           0.0  0.2 08:22:01 /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+  481     1 shashank           0.1  0.5 08:22:01 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  486     1 shashank           0.0  0.1 08:22:01 /System/Library/CoreServices/AccessibilityUIServer.app/Contents/MacOS/AccessibilityUIServer
+  487     1 shashank           0.0  0.2 08:22:01 /System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent
+  489     1 shashank           0.0  0.1 08:22:01 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+  491     1 shashank           0.0  0.2 08:22:01 /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd
+  495     1 root               0.0  0.0 08:22:01 automountd
+  497     1 shashank           0.0  0.0 08:22:01 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent
+  499     1 shashank           0.0  0.1 08:22:01 /System/Library/CoreServices/audioaccessoryd
+  500     1 shashank           0.1  0.1 08:22:01 /System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary
+  504     1 shashank           0.0  0.2 08:22:01 /System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+  509     1 shashank           0.0  0.1 08:22:00 /System/Library/ExtensionKit/Extensions/WallpaperAerialsExtension.appex/Contents/MacOS/WallpaperAerialsExtension
+  511     1 _oahd              0.0  0.0 08:22:00 /usr/libexec/rosetta/oahd
+  514     1 shashank           0.0  0.1 08:22:00 /System/Library/PrivateFrameworks/DoNotDisturbServer.framework/Support/donotdisturbd
+  517     1 shashank           0.0  0.0 08:22:00 /System/Library/PrivateFrameworks/CommunicationsFilter.framework/CMFSyncAgent
+  522     1 _nearbyd           0.0  0.1 08:22:00 /usr/libexec/nearbyd
+  524     1 shashank           0.0  0.1 08:22:00 /System/Library/CoreServices/UIKitSystem.app/Contents/MacOS/UIKitSystem
+  527     1 shashank           0.0  0.1 08:22:00 /usr/libexec/milod
+  530     1 shashank           0.0  0.1 08:22:00 /System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/CalendarWidgetExtension
+  531     1 shashank           0.0  0.3 08:21:59 /usr/libexec/duetexpertd
+  532     1 shashank           0.0  0.2 08:21:59 /System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget
+  533     1 shashank           0.0  0.2 08:21:59 /System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget
+  535     1 shashank           0.0  0.1 08:21:59 /System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+  536     1 shashank           0.0  0.1 08:21:59 /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+  537     1 shashank           0.0  0.1 08:21:59 /System/Applications/Clock.app/Contents/PlugIns/WorldClockWidget.appex/Contents/MacOS/WorldClockWidget
+  538     1 shashank           0.0  0.1 08:21:59 /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.extra.xpc/Contents/MacOS/com.apple.dock.extra
+  542     1 shashank           0.0  0.1 08:21:59 /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent
+  543     1 shashank           0.0  0.5 08:21:59 /System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter
+  545     1 shashank           0.0  0.1 08:21:59 /System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/Resources/familycircled
+  555     1 shashank           0.0  0.1 08:21:58 /System/Cryptexes/App/usr/libexec/com.apple.Safari.History
+  571     1 root               0.0  0.0 08:21:58 /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/CVMServer
+  576     1 shashank           0.0  0.5 08:21:57 /System/Library/CoreServices/Spotlight.app/Contents/MacOS/Spotlight
+  579     1 shashank           0.0  0.1 08:21:57 /System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.iCloudDriveFileProvider.appex/Contents/MacOS/com.apple.CloudDocs.iCloudDriveFileProvider
+  583     1 shashank           0.0  0.2 08:21:57 /System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService
+  585     1 shashank           0.0  0.1 08:21:57 /System/Library/Frameworks/InputMethodKit.framework/Resources/imklaunchagent
+  589     1 shashank           0.0  0.1 08:21:57 /System/Library/Input Methods/PressAndHold.app/Contents/PlugIns/PAH_Extension.appex/Contents/MacOS/PAH_Extension
+  591     1 shashank           0.0  0.1 08:21:57 /usr/libexec/networkserviceproxy
+  596     1 shashank           0.0  0.1 08:21:56 /System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd
+  598     1 shashank           0.0  0.1 08:21:56 /Applications/Spotify (old).app/Contents/Frameworks/Spotify Helper.app/Contents/MacOS/Spotify Helper
+  599     1 shashank           0.0  0.1 08:21:56 /usr/libexec/avconferenced
+  600     1 shashank           0.0  0.0 08:21:56 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+  623     1 shashank           0.0  0.2 08:21:54 /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistantd
+  629     1 shashank           0.0  0.1 08:21:53 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.113/Helpers/chrome_crashpad_handler
+  631     1 shashank           0.0  0.1 08:21:53 /System/Library/PrivateFrameworks/PassKitCore.framework/passd
+  640   469 shashank           0.0  0.2 08:21:53 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.113/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif)
+  643   469 shashank           0.0  0.4 08:21:53 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.113/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif)
+  644     1 shashank           0.0  0.0 08:21:53 /System/Library/Image Capture/Support/icdd
+  645     1 shashank           0.0  0.1 08:21:53 /Applications/Visual Studio Code.app/Contents/Frameworks/Electron Framework.framework/Helpers/chrome_crashpad_handler
+  646     1 shashank           0.0  0.0 08:21:53 /System/Library/Frameworks/ImageCaptureCore.framework/Versions/A/XPCServices/mscamerad-xpc.xpc/Contents/MacOS/mscamerad-xpc
+  647     1 shashank           0.0  0.0 08:21:53 /usr/libexec/ptpcamerad
+  650     1 _applepay          0.0  0.0 08:21:52 /usr/sbin/distnoted
+  654   468 shashank           0.0  0.4 08:21:52 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper
+  655   468 shashank           0.0  0.4 08:21:52 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper
+  658   468 shashank           0.1  2.5 08:21:51 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer)
+  689   468 shashank           0.0  0.5 08:21:50 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper
+  692     1 shashank           0.0  0.1 08:21:50 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport
+  702     1 shashank           0.0  0.3 08:21:50 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+  703   468 shashank           0.0  0.2 08:21:50 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper
+  707   469 shashank           0.0  0.1 08:21:49 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.113/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif)
+  708     1 shashank           0.0  0.0 08:21:49 /System/Cryptexes/App/usr/libexec/webinspectord
+  709     1 shashank           0.0  0.1 08:21:49 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents/MacOS/com.apple.CoreSimulator.CoreSimulatorService
+  710     1 shashank           0.0  0.0 08:21:49 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/XPCServices/remotepairingd.xpc/Contents/MacOS/remotepairingd
+  712     1 root               0.0  0.0 08:21:49 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+  718     1 shashank           0.0  0.1 08:21:49 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/SimulatorTrampoline.xpc/Contents/MacOS/SimulatorTrampoline
+  750   472 shashank           0.0  0.2 08:21:48 /Applications/Spotify (old).app/Contents/Frameworks/Spotify Helper.app/Contents/MacOS/Spotify Helper
+  752   472 shashank           0.0  0.3 08:21:48 /Applications/Spotify (old).app/Contents/Frameworks/Spotify Helper.app/Contents/MacOS/Spotify Helper
+  753   472 shashank           0.0  0.1 08:21:48 /Applications/Spotify (old).app/Contents/Frameworks/Spotify Helper.app/Contents/MacOS/Spotify Helper
+  783   472 shashank           0.0  0.2 08:21:48 /Applications/Spotify (old).app/Contents/Frameworks/Spotify Helper (Renderer).app/Contents/MacOS/Spotify Helper (Renderer)
+  784   472 shashank           0.0  0.2 08:21:47 /Applications/Spotify (old).app/Contents/Frameworks/Spotify Helper (Renderer).app/Contents/MacOS/Spotify Helper (Renderer)
+  843   469 shashank           0.0  0.2 08:21:46 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/159.0.8154.113/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer)
+  850     1 shashank           5.2  0.4 08:21:46 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+  858     1 shashank           0.0  0.1 08:21:46 /System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent
+  860     1 shashank           0.0  0.1 08:21:46 /System/Library/CoreServices/diagnostics_agent
+  861     1 shashank           0.0  0.1 08:21:46 /System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent
+  864     1 shashank           0.0  0.0 08:21:46 /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+  877     1 _gamecontrollerd   0.0  0.0 08:21:44 /usr/sbin/distnoted
+  894     1 _fpsd              0.0  0.0 08:21:38 /System/Library/PrivateFrameworks/CoreFP.framework/Versions/A/fairplayd
+  930     1 _installcoordinationd   0.0  0.0 08:21:29 /System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd
+  932     1 _installcoordinationd   0.0  0.0 08:21:29 /usr/sbin/distnoted
+  937     1 root               0.0  0.0 08:21:25 /System/Library/CoreServices/CrashReporterSupportHelper
+  950     1 shashank           0.0  0.1 08:21:16 /System/Applications/Calendar.app/Contents/Extensions/CalendarIntentsExtension.appex/Contents/MacOS/CalendarIntentsExtension
+  951     1 shashank           0.0  0.1 08:21:16 /System/Applications/Messages.app/Contents/Extensions/MessagesActionExtension.appex/Contents/MacOS/MessagesActionExtension
+  963     1 postgres           0.0  0.0 08:21:14 /usr/sbin/distnoted
+  966     1 postgres           0.0  0.0 08:21:13 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport
+  971     1 shashank           0.0  0.0 08:21:12 /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged
+  980     1 postgres           0.0  0.0 08:21:12 /usr/libexec/lsd
+ 1012     1 shashank           0.0  0.1 08:20:47 /System/Library/PrivateFrameworks/IntelligencePlatformCompute.framework/Versions/A/XPCServices/IntelligencePlatformComputeService.xpc/Contents/MacOS/IntelligencePlatformComputeService
+ 1022     1 shashank           0.0  0.0 08:20:35 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdwrite
+ 1028     1 shashank           0.0  0.2 08:20:32 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+ 1029     1 shashank           0.0  0.1 08:20:32 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+ 1041     1 _rmd               0.0  0.0 08:20:08 /usr/sbin/distnoted
+ 1075     1 root               0.0  0.1 08:18:44 /usr/libexec/wifivelocityd
+ 1080     1 _netbios           0.0  0.0 08:18:39 /usr/sbin/netbiosd
+ 1082     1 root               0.0  0.0 08:18:38 /System/Library/CoreServices/SubmitDiagInfo
+ 1088     1 _networkd          0.0  0.0 08:18:36 /usr/sbin/distnoted
+ 1106     1 shashank           0.0  0.5 08:18:20 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+ 1108     1 shashank           0.0  0.1 08:18:20 /System/Library/PrivateFrameworks/SafariShared.framework/Versions/A/XPCServices/com.apple.Safari.SearchHelper.xpc/Contents/MacOS/com.apple.Safari.SearchHelper
+ 1167     1 shashank           0.0 10.2 08:17:54 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+ 1171     1 shashank           0.0  1.6 08:17:44 /System/Library/Services/AppleSpell.service/Contents/MacOS/AppleSpell
+ 1176     1 shashank           0.0  0.1 08:17:41 /usr/libexec/proactived
+ 1185     1 shashank           1.6  0.2 08:17:31 /System/iOSSupport/System/Library/ExtensionKit/Extensions/MauiAUSP.appex/Contents/MacOS/MauiAUSP
+ 1189     1 shashank           0.0  1.7 08:17:29 /Applications/ChatGPT.app/Contents/MacOS/ChatGPT
+ 1192     1 shashank           0.0  0.1 08:17:29 /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.external.extra.arm64.xpc/Contents/MacOS/com.apple.dock.external.extra.arm64
+ 1194     1 shashank           0.0  0.1 08:17:29 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/browser_crashpad_handler
+ 1196     1 shashank           0.0  0.1 08:17:29 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/browser_crashpad_handler
+ 1213  1189 shashank           0.0  0.3 08:17:28 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif)
+ 1216  1189 shashank           0.0  0.5 08:17:28 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif)
+ 1218  1189 shashank           0.0  0.2 08:17:28 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif)
+ 1235  1189 shashank           0.0  0.2 08:17:26 /Applications/ChatGPT.app/Contents/Resources/native/bare-modifier-monitor
+ 1241  1189 shashank           0.0  0.6 08:17:26 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif)
+ 1245  1189 shashank           0.3  1.1 08:17:26 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/Codex (Aperitif Renderer).app/Contents/MacOS/Codex (Aperitif Renderer)
+ 1246  1241 shashank           0.0  0.6 08:17:26 /Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+ 1254  1189 shashank           0.0  0.3 08:17:23 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif)
+ 1262  1189 shashank           0.0  0.3 08:17:22 /Users/shashank/.codex/computer-use/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService
+ 1280     1 shashank           0.0  0.2 08:17:21 /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc/Contents/MacOS/com.apple.SafariPlatformSupport.Helper
+ 1291  1189 shashank           0.0  0.1 08:17:20 /Users/shashank/Library/Application Support/Codex/artifact-sessions/runtime-generations/generation-KK3OTa/runtime/bin/node
+ 1350  1189 shashank           0.0  0.2 08:17:17 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/Codex (Aperitif Renderer).app/Contents/MacOS/Codex (Aperitif Renderer)
+ 1351  1189 shashank           0.0  0.2 08:17:16 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/159.0.8154.113/Helpers/Codex (Aperitif Renderer).app/Contents/MacOS/Codex (Aperitif Renderer)
+ 1374     1 shashank           0.0  0.1 08:16:38 /Applications/ChatGPT.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate
+ 1375     1 shashank           0.0  0.2 08:16:38 /Users/shashank/Library/Caches/com.openai.codex/org.sparkle-project.Sparkle/Launcher/BPRjmUZUB/Updater.app/Contents/MacOS/Updater
+ 1864     1 shashank           2.6  1.2 07:57:42 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+ 1902     1 shashank           0.0  0.2 07:54:52 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+ 1903     1 shashank           0.0  0.2 07:54:52 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+ 2468     1 root               0.0  0.1 05:18:24 /usr/libexec/aned
+ 2602     1 root               0.0  0.1 05:15:46 /System/Library/PrivateFrameworks/SystemStatusServer.framework/Support/systemstatusd
+ 2639     1 shashank           0.0  0.1 05:15:26 /Applications/Visual Studio Code.app/Contents/Frameworks/Squirrel.framework/Resources/ShipIt
+ 2657     1 shashank           0.5  0.2 05:14:52 /System/Library/CoreServices/Siri.app/Contents/MacOS/Siri
+ 2668     1 shashank           0.1  0.2 05:13:49 /System/Library/CoreServices/Siri.app/Contents/XPCServices/SiriNCService.xpc/Contents/MacOS/SiriNCService
+ 3162     1 shashank           0.0  0.2 04:20:46 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/ThemeWidgetControlViewService.xpc/Contents/MacOS/ThemeWidgetControlViewService
+ 3272     1 shashank           0.1  0.4 04:04:43 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+ 3273     1 shashank           0.0  0.2 04:04:42 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+ 3282   468 shashank           0.6  0.4 04:04:28 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper
+ 3283   468 shashank           0.0  1.0 04:04:28 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Plugin).app/Contents/MacOS/Code Helper (Plugin)
+ 3304  3283 shashank           0.0  0.4 04:04:27 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Plugin).app/Contents/MacOS/Code Helper (Plugin)
+ 3338     1 shashank           0.0  0.2 04:03:57 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/ThemeWidgetControlViewService.xpc/Contents/MacOS/ThemeWidgetControlViewService
+ 3621     1 shashank           0.0  0.1 03:41:50 /System/Library/PrivateFrameworks/Synapse.framework/Support/contentlinkingd
+ 3625     1 root               0.0  0.0 03:41:22 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/com.apple.CodeSigningHelper.xpc/Contents/MacOS/com.apple.CodeSigningHelper
+ 3627     1 shashank           0.0  0.1 03:41:20 /System/Cryptexes/App/usr/libexec/SafariBookmarksSyncAgent
+ 3628     1 shashank           0.0  0.3 03:41:20 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+ 3631     1 root               0.0  0.1 03:41:20 /usr/libexec/usermanagerd
+ 3632     1 shashank           0.0  0.1 03:41:20 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+ 3674     1 root               0.0  0.1 03:40:30 /usr/libexec/audioanalyticsd
+ 3676     1 root               0.0  0.1 03:40:30 /usr/libexec/rtcreportingd
+ 3692     1 root               0.0  0.1 03:40:13 /usr/libexec/nehelper
+ 3693     1 shashank           0.0  0.1 03:40:13 /usr/libexec/neagent
+ 3720     1 shashank           0.0  0.1 03:39:51 /System/Library/PrivateFrameworks/EmailDaemon.framework/Versions/A/maild
+ 3733     1 shashank           0.0  0.2 03:36:55 /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd
+ 3743     1 shashank           0.0  0.2 03:36:42 /System/Library/CoreServices/talagentd
+ 3754     1 shashank           0.0  0.2 03:35:56 /System/Library/PrivateFrameworks/HearingCore.framework/heard
+ 3856     1 _locationd         0.0  0.1 03:28:17 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+ 4279     1 shashank           0.0  0.2 02:53:58 /usr/libexec/pkd
+ 4287     1 shashank           0.0  0.1 02:53:57 /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+ 4446     1 root               0.0  0.1 02:53:37 /System/Library/CoreServices/osanalyticshelper
+ 4756     1 root               0.0  0.1 02:53:28 /usr/libexec/mobileassetd
+ 4782     1 shashank           0.0  0.2 02:53:17 /System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+ 4783     1 shashank           0.0  0.1 02:53:17 /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd
+ 4785     1 shashank           0.0  0.1 02:53:16 /System/Library/Frameworks/Contacts.framework/Support/contactsd
+ 4788     1 shashank           0.0  0.1 02:53:16 /usr/libexec/dmd
+ 4802     1 shashank           0.0  0.1 02:53:15 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+ 4803     1 root               0.0  0.1 02:53:15 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+ 4819     1 shashank           0.0  0.2 02:53:12 /System/Library/CoreServices/Keychain Circle Notification.app/Contents/MacOS/Keychain Circle Notification
+ 4835     1 root               0.0  0.1 02:52:18 /System/Library/CoreServices/TimeMachine/backupd
+ 4839     1 _biome             0.0  0.1 02:51:50 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/biomed
+ 4841     1 shashank           0.0  0.1 02:51:34 /usr/libexec/searchpartyuseragent
+ 4843     1 shashank           0.0  0.1 02:51:33 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+ 4845     1 root               0.0  0.1 02:51:33 /usr/libexec/findmybeaconingd
+ 4846     1 root               0.0  0.0 02:51:33 /usr/libexec/securityd_system
+ 4847     1 root               0.0  0.1 02:51:33 /usr/libexec/mobileactivationd
+ 4848     1 shashank           0.0  0.2 02:51:33 /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+ 4849     1 _fpsd              0.0  0.1 02:51:33 /System/Library/PrivateFrameworks/CoreADI.framework/adid
+ 4850     1 root               0.0  0.1 02:51:33 /usr/libexec/storagekitd
+ 4857     1 root               0.0  0.1 02:51:12 /usr/libexec/triald_system
+ 4860     1 root               0.0  0.1 02:51:12 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+ 4887     1 root               0.0  0.1 02:46:30 /usr/libexec/wifip2pd
+ 4891     1 shashank           0.0  0.1 02:46:17 /System/Library/PrivateFrameworks/SiriAnalytics.framework/Versions/A/XPCServices/SAExtensionOrchestrator.xpc/Contents/MacOS/SAExtensionOrchestrator
+ 4892     1 shashank           0.0  0.1 02:46:17 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+ 4893     1 shashank           0.0  0.1 02:46:16 /System/Library/ExtensionKit/Extensions/GMSSELFIngestor.appex/Contents/MacOS/GMSSELFIngestor
+ 4894     1 shashank           0.0  0.1 02:46:16 /System/Library/ExtensionKit/Extensions/IFTranscriptSELFIngestor.appex/Contents/MacOS/IFTranscriptSELFIngestor
+ 4895     1 shashank           0.0  0.1 02:46:16 /System/Library/ExtensionKit/Extensions/BiomeSELFIngestor.appex/Contents/MacOS/BiomeSELFIngestor
+ 4896     1 shashank           0.0  0.1 02:46:16 /System/Library/ExtensionKit/Extensions/IFTelemetrySELFIngestor.appex/Contents/MacOS/IFTelemetrySELFIngestor
+ 4906     1 root               0.0  0.1 02:44:18 /usr/libexec/powerdatad
+ 4908     1 shashank           0.0  0.2 02:44:09 /usr/libexec/knowledge-agent
+ 4920     1 shashank           0.0  0.2 02:44:09 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreautha.bundle/Contents/MacOS/coreautha
+ 4921     1 shashank           0.0  0.1 02:44:08 /usr/libexec/inputanalyticsd
+ 4923     1 shashank           0.0  0.2 02:44:08 /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+ 4925     1 shashank           0.0  0.2 02:44:08 /System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent
+ 4927     1 shashank           0.0  0.1 02:44:08 /usr/libexec/remindd
+ 4928     1 root               0.0  0.1 02:44:08 /usr/libexec/PowerUIAgent
+ 4930     1 shashank           0.0  0.1 02:44:08 /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+ 4933     1 shashank           0.0  0.2 02:44:07 /System/Cryptexes/App/usr/libexec/AuthenticationServicesAgent
+ 4936     1 shashank           0.0  0.1 02:44:07 /System/Library/Frameworks/CryptoTokenKit.framework/ctkd
+ 4940     1 root               0.0  0.0 02:44:07 /usr/libexec/sysmond
+ 4941     1 shashank           0.0  0.0 02:44:07 /usr/libexec/keychainsharingmessagingd
+ 4942     1 shashank           0.0  0.1 02:44:07 /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+ 4944     1 shashank           0.0  0.1 02:44:06 /System/Library/CoreServices/ScopedBookmarkAgent
+ 4953     1 shashank           0.0  0.1 02:44:05 /System/Library/Frameworks/ManagedSettings.framework/Versions/A/ManagedSettingsAgent
+ 4954     1 shashank           0.0  0.2 02:44:05 /System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent
+ 4957     1 shashank           0.0  0.1 02:44:05 /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService
+ 4963     1 shashank           0.0  0.2 02:43:55 /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app/Contents/MacOS/AppSSOAgent
+ 4967     1 root               0.0  0.1 02:43:54 /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSODaemon
+ 4968     1 root               0.0  0.0 02:43:54 /System/Library/Frameworks/SystemExtensions.framework/Versions/A/Helpers/sysextd
+ 4975     1 shashank           0.0  0.1 02:43:51 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/TrustedPeersHelper.xpc/Contents/MacOS/TrustedPeersHelper
+ 4978     1 root               0.0  0.1 02:43:50 /usr/libexec/coreduetd
+ 4982     1 shashank           0.0  0.2 02:43:47 /System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird
+ 4985     1 shashank           0.0  0.2 02:43:45 /System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/ShortcutsViewService.xpc/Contents/MacOS/ShortcutsViewService
+ 5017     1 shashank           0.0  0.1 02:40:14 /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+ 5019     1 shashank           0.0  0.1 02:40:14 /System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+ 5020     1 root               0.0  0.1 02:40:14 /System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+ 5034     1 shashank           0.0  0.1 02:28:33 /usr/libexec/promotedcontentd
+ 5051     1 shashank           0.0  0.0 02:23:50 /System/Library/Frameworks/ImageIO.framework/Versions/A/XPCServices/ImageIOXPCService.xpc/Contents/MacOS/ImageIOXPCService
+ 5053     1 shashank           0.0  0.1 02:23:46 /usr/libexec/keyboardservicesd
+ 5056     1 shashank           0.0  0.1 02:23:40 /System/Library/CoreServices/iconservicesagent
+ 5069     1 shashank           0.0  0.2 02:23:38 /usr/libexec/studentd
+ 5073     1 shashank           0.0  0.2 02:23:37 /System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+ 5074     1 shashank           0.0  0.2 02:23:36 /usr/libexec/transparencyd
+ 5075     1 shashank           0.0  0.2 02:23:36 /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+ 5080     1 shashank           0.0  0.1 02:23:35 /usr/libexec/icloudwebd
+ 5081     1 shashank           0.0  0.0 02:23:35 /System/Library/PrivateFrameworks/CoreThreadCommissionerService.framework/CoreThreadCommissionerServiced
+ 5082     1 shashank           0.0  0.1 02:23:35 /System/Library/PrivateFrameworks/People.framework/peopled
+ 5083     1 shashank           0.0  0.1 02:23:35 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+ 5084     1 shashank           0.0  0.1 02:23:34 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+ 5085     1 _accessoryupdater   0.0  0.1 02:23:34 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd
+ 5086     1 root               0.0  0.1 02:23:34 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+ 5087     1 _assetcache        0.0  0.0 02:23:33 /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService
+ 5088     1 shashank           0.0  0.1 02:23:32 /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistant_service
+ 5089     1 _applepay          0.0  0.0 02:23:26 /usr/libexec/nfcd
+ 5090     1 _applepay          0.0  0.0 02:23:26 /System/Library/PrivateFrameworks/NearFieldPrivateServices.framework/Versions/A/XPCServices/NFStorageServer.xpc/Contents/MacOS/NFStorageServer
+ 5092     1 shashank           0.0  0.1 02:23:25 /System/Library/PrivateFrameworks/iTunesCloud.framework/Support/itunescloudd
+ 5095     1 shashank           0.0  0.1 02:23:08 /usr/libexec/swcd
+ 5096     1 shashank           0.0  0.1 02:23:08 /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+ 5098     1 shashank           0.0  0.1 02:23:08 /System/Cryptexes/App/usr/libexec/SafariNotificationAgent
+ 5099     1 shashank           0.0  0.0 02:23:08 /System/Library/Frameworks/MediaAccessibility.framework/Versions/A/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/Contents/MacOS/com.apple.accessibility.mediaaccessibilityd
+ 5100     1 shashank           0.0  0.1 02:23:06 /System/Library/Frameworks/Translation.framework/translationd
+ 5103     1 shashank           0.0  0.1 02:23:01 /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/reversetemplated
+ 5110     1 shashank           0.0  0.2 02:21:17 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+ 5111     1 root               0.0  0.0 02:21:17 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Versions/A/XPCServices/com.apple.AppStoreDaemon.StorePrivilegedODRService.xpc/Contents/MacOS/com.apple.AppStoreDaemon.StorePrivilegedODRService
+ 5112     1 shashank           0.0  0.1 02:21:16 /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd
+ 5134     1 shashank           0.0  0.0 02:16:17 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 5149     1 _gamecontrollerd   0.0  0.1 02:13:20 /usr/libexec/gamecontrollerd
+ 5150     1 shashank           0.0  0.1 02:13:19 /usr/libexec/gamecontrolleragentd
+ 5154     1 root               0.0  0.0 02:12:06 /System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/CategoriesService
+ 5167     1 root               0.0  0.1 02:09:25 /usr/libexec/countryd
+ 5168     1 shashank           0.0  0.1 02:09:08 /usr/libexec/feedbackd
+ 5169     1 shashank           0.0  0.0 02:09:07 /usr/libexec/assessmentagent
+ 5170     1 shashank           0.0  0.1 02:09:05 /usr/libexec/replayd
+ 5174     1 root               0.0  0.0 02:08:29 /usr/libexec/online-auth-agent
+ 5178     1 root               0.0  0.1 02:08:03 /usr/libexec/powerexperienced
+ 5179     1 shashank           0.0  0.1 02:08:02 /System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter
+ 5180     1 shashank           0.0  0.1 02:08:01 /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+ 5181     1 shashank           0.0  0.1 02:08:01 /usr/libexec/secinitd
+ 5183     1 shashank           0.0  0.1 02:07:57 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsagent
+ 5184     1 shashank           0.0  0.1 02:07:52 /System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/Resources/commerce
+ 5185     1 root               0.0  0.1 02:07:46 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+ 5186     1 root               0.0  0.1 02:07:46 /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XProtectBridgeService.xpc/Contents/MacOS/XProtectBridgeService
+ 5214     1 shashank           0.0  0.1 02:03:29 /System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/Versions/A/intelligenceplatformd
+ 5216     1 root               0.0  0.0 02:03:12 /System/Library/CoreServices/TimeMachine/backupd-helper
+ 5231     1 shashank           0.0  0.1 01:59:46 /System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+ 5234     1 root               0.0  0.0 01:59:44 /usr/libexec/seputil
+ 5242     1 shashank           0.0  0.1 01:58:46 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+ 5249     1 shashank           0.0  0.1 01:57:45 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTEncoderXPCService.xpc/Contents/MacOS/VTEncoderXPCService
+ 5255     1 shashank           0.0  0.1 01:57:17 /usr/libexec/triald
+ 5256     1 shashank           0.0  0.1 01:57:17 /System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingService.xpc/Contents/MacOS/TrialArchivingService
+ 5273     1 _iconservices      0.0  0.0 01:55:17 /System/Library/CoreServices/iconservicesd
+ 5283     1 shashank           0.0  0.0 01:55:15 /System/Library/PrivateFrameworks/CoreFollowUp.framework/Versions/A/Support/followupd
+ 5285     1 shashank           0.0  0.1 01:55:15 /System/Library/PrivateFrameworks/CloudPhotoServices.framework/Versions/A/XPCServices/com.apple.CloudPhotosConfiguration.xpc/Contents/MacOS/com.apple.CloudPhotosConfiguration
+ 5286     1 shashank           0.0  0.1 01:55:15 /System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/FeatureAccessAgent
+ 5287     1 shashank           0.0  0.1 01:55:15 /System/Library/PrivateFrameworks/CoreCDP.framework/Versions/A/Resources/cdpd
+ 5288     1 shashank           0.0  0.1 01:55:15 /usr/libexec/findmylocateagent
+ 5289     1 root               0.0  0.1 01:55:14 /usr/libexec/findmydeviced
+ 5290     1 root               0.0  0.0 01:55:14 /usr/libexec/containermanagerd_system
+ 5291     1 shashank           0.0  0.1 01:55:14 /usr/libexec/findmydevice-user-agent
+ 5292     1 shashank           0.0  0.1 01:55:13 /System/Library/Frameworks/ClassKit.framework/Versions/A/progressd
+ 5294     1 shashank           0.0  0.1 01:55:12 /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+ 5296     1 shashank           0.0  0.1 01:55:12 /System/Library/PrivateFrameworks/CommunicationTrust.framework/Support/communicationtrustd
+ 5299     1 root               0.0  0.0 01:55:11 /usr/libexec/smd
+ 5301     1 shashank           0.0  0.1 01:55:05 /System/Library/PrivateFrameworks/iCloudDriveService.framework/XPCServices/ContainerMetadataExtractor.xpc/Contents/MacOS/ContainerMetadataExtractor
+ 5302     1 shashank           0.0  0.3 01:55:05 /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+ 5303     1 shashank           0.0  0.1 01:55:04 /System/Library/PrivateFrameworks/SessionCore.framework/Support/liveactivitiesd
+ 5304     1 shashank           0.0  0.2 01:55:04 /System/Library/PrivateFrameworks/ReplicatorCore.framework/Support/replicatord
+ 5306     1 shashank           0.0  0.1 01:55:03 /System/Library/PrivateFrameworks/MobileTimer.framework/Executables/mobiletimerd
+ 5308     1 shashank           0.0  0.1 01:54:58 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+ 5309     1 shashank           0.0  0.0 01:54:53 /System/Library/CoreServices/pbs
+ 5310     1 shashank           0.0  0.2 01:54:52 /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeAgent
+ 5311     1 shashank           0.0  0.0 01:54:51 /System/Library/Frameworks/FamilyControls.framework/Versions/A/FamilyControlsAgent
+ 5312     1 shashank           0.0  0.1 01:54:51 /System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/CategoriesService
+ 5313     1 root               0.0  0.0 01:54:51 /usr/libexec/sandboxd
+ 5325     1 shashank           0.0  0.1 01:52:08 /System/Cryptexes/App/usr/libexec/webpushd
+ 5371     1 shashank           0.0  0.1 01:45:21 /System/Library/PrivateFrameworks/CoreRecents.framework/Versions/A/Support/recentsd
+ 5372     1 shashank           0.0  0.1 01:45:21 /System/Library/PrivateFrameworks/IntlPreferences.framework/Support/localizationswitcherd
+ 5373     1 shashank           0.0  0.1 01:45:21 /System/Library/Frameworks/Security.framework/Versions/A/Resources/CloudKeychainProxy.bundle/Contents/MacOS/CloudKeychainProxy
+ 5374     1 shashank           0.0  0.1 01:45:21 /usr/libexec/appleaccountd
+ 5375     1 root               0.0  0.1 01:45:21 /System/Library/PrivateFrameworks/AppleCredentialManager.framework/AppleCredentialManagerDaemon
+ 5376     1 root               0.0  0.2 01:45:21 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 5378     1 _softwareupdate    0.0  0.1 01:45:21 /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated
+ 5379     1 root               0.0  0.2 01:45:21 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 5380     1 root               0.0  0.1 01:45:21 /System/Volumes/Update/MobileAsset/MobileAssetBrain/71474A81-3C8C-49AF-8922-F406E56D3FAF/.graft/System/Library/CoreServices/com.apple.MobileAsset.DownloadService.Backported.xpc/Contents/MacOS/com.apple.MobileAsset.DownloadService.Backported
+ 5381     1 root               0.0  0.1 01:45:20 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+ 5382     1 shashank           0.0  0.1 01:45:19 /System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributionagent
+ 5383     1 shashank           0.0  0.1 01:45:19 /usr/libexec/mlhostd
+ 5384     1 shashank           0.0  0.1 01:45:19 /System/Library/PrivateFrameworks/HomeKitEvents.framework/Support/homeeventsd
+ 5385     1 _softwareupdate    0.0  0.1 01:45:18 /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated
+ 5387     1 root               0.0  0.0 01:45:18 /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Versions/A/XPCServices/com.apple.MobileSoftwareUpdate.CleanupPreparePathService.xpc/Contents/MacOS/com.apple.MobileSoftwareUpdate.CleanupPreparePathService
+ 5391     1 shashank           0.0  0.1 01:45:18 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+ 5400     1 shashank           0.0  0.1 01:45:16 /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf
+ 5401     1 shashank           0.0  0.2 01:45:08 /usr/libexec/siriknowledged
+ 5402     1 shashank           0.0  0.1 01:45:08 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+ 5403     1 root               0.0  0.1 01:45:08 /usr/libexec/assetsubscriptiond
+ 5407     1 _hidd              0.0  0.0 01:43:04 /usr/libexec/hidd
+ 5408     1 shashank           0.0  0.0 01:43:04 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+ 5409     1 root               0.0  0.1 01:43:04 /usr/libexec/nesessionmanager
+ 5411     1 shashank           0.0  0.1 01:41:14 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+ 5414     1 root               0.0  0.0 01:41:08 /usr/libexec/applekeystored
+ 5476     1 root               0.0  0.0 01:25:15 /usr/libexec/keybagd
+ 5477     1 shashank           0.0  0.1 01:25:15 /System/Library/PrivateFrameworks/MapsSync.framework/mapssyncd
+ 5525     1 root               0.0  0.0 01:03:04 /System/Library/PrivateFrameworks/PowerLog.framework/Versions/A/XPCServices/PerfPowerTelemetryClientRegistrationService.xpc/Contents/MacOS/PerfPowerTelemetryClientRegistrationService
+ 5526     1 shashank           0.0  0.1 01:03:03 /System/Library/PrivateFrameworks/ProtectedCloudStorage.framework/Helpers/ProtectedCloudKeySyncing
+ 5529     1 shashank           0.0  0.1    39:13 /System/Library/PrivateFrameworks/Stickers.framework/Support/stickersd
+ 5530     1 root               0.0  0.0    39:13 /usr/libexec/dirhelper
+ 5583     1 shashank           0.0  0.3    07:47 /usr/libexec/naturallanguaged
+ 5599     1 shashank           0.0  0.2    04:27 /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent
+ 5601     1 shashank           0.0  0.1    04:26 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+ 5602     1 shashank           0.0  0.3    04:26 /System/Library/ExtensionKit/Extensions/TextThumbnailExtension.appex/Contents/MacOS/TextThumbnailExtension
+ 5604     1 shashank           0.0  0.0    04:21 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+ 5606     1 root               0.0  0.1    04:16 /usr/sbin/systemsoundserverd
+ 5607     1 root               0.0  0.0    04:16 /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+ 5608     1 root               0.0  0.1    04:16 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+ 5615     1 postgres           0.0  0.1    02:39 /usr/libexec/pkd
+ 5616     1 postgres           0.0  0.0    02:39 /usr/sbin/cfprefsd
+ 5617     1 postgres           0.0  0.1    02:39 /usr/libexec/containermanagerd
+ 5618     1 postgres           0.0  0.1    02:39 /usr/libexec/trustd
+ 5620     1 root               0.0  0.1    02:38 /usr/libexec/trustdFileHelper
+ 5621     1 root               0.0  0.0    02:37 /System/Library/PrivateFrameworks/MobileAsset.framework/Versions/A/XPCServices/ManifestStorageService.xpc/Contents/MacOS/ManifestStorageService
+ 5622  3283 shashank           0.0  0.7    02:36 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Plugin).app/Contents/MacOS/Code Helper (Plugin)
+ 5624  3283 shashank           0.0  0.9    02:36 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Plugin).app/Contents/MacOS/Code Helper (Plugin)
+ 5637     1 shashank           0.0  0.2    02:13 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+ 5647     1 shashank           0.0  0.2    00:37 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+ 5648     1 shashank           0.0  0.1    00:37 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+ 1865  1864 root               0.0  0.0 07:57:41 login
+ 1866  1865 shashank           0.5  0.0 07:57:41 -zsh
+ 5652  1866 shashank           6.6  0.0    00:01 bash
+ 5673  5652 root               0.0  0.0    00:00 ps
+Exit Status: 0
+------------------------------------
+
+Process Information Collection Completed.
