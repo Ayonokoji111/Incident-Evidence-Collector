@@ -109,7 +109,9 @@ Run the complete evidence collection using one command:
 bash incident_collector.sh
 ```
 # Display all five evidence reports
+```bash
 LATEST_COLLECTION=$(ls -td evidence/collection_* | head -1); for FILE in system_info.txt process_info.txt network_info.txt filesystem_info.txt manifest.txt; do echo "\n========== $FILE =========="; cat "$LATEST_COLLECTION/$FILE"; done
+```
 
 This single command executes all collection modules and generates the five evidence files.
 
